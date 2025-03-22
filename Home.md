@@ -1,1 +1,1 @@
-Welcome to the definer wiki!
+# https://lumetrium.com/definer/wiki
